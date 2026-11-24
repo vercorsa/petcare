@@ -1,0 +1,90 @@
+{
+  "1": {
+    "id": "1",
+    "name": "Max",
+    "age": 3,
+    "size": "Médio",
+    "species": "Cão",
+    "location": "Lisboa, Portugal",
+    "description": "Max é um cão alegre e cheio de energia que adora brincar e fazer novos amigos. É muito carinhoso e perfeito para famílias ativas. Já está vacinado, castrado e pronto para encontrar o seu lar definitivo. Dá-se bem com crianças e outros cães.",
+    "imageUrl": "https://images.unsplash.com/photo-1747045200613-0dc76be6ded0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800",
+    "status": "Disponível"
+  },
+  "2": {
+    "id": "2",
+    "name": "Luna",
+    "age": 2,
+    "size": "Pequeno",
+    "species": "Gato",
+    "location": "Porto, Portugal",
+    "description": "Luna é uma gata elegante e independente, mas extremamente carinhosa com quem confia. Adora passar tempo na janela a observar o mundo. Ideal para apartamentos. Está esterilizada, vacinada e desparasitada.",
+    "imageUrl": "https://images.unsplash.com/photo-1647806422508-0322f33e270b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800",
+    "status": "Disponível"
+  },
+  "3": {
+    "id": "3",
+    "name": "Bobby",
+    "age": 5,
+    "size": "Grande",
+    "species": "Cão",
+    "location": "Braga, Portugal",
+    "description": "Bobby é um golden retriever gentil e leal, perfeito para famílias. Muito paciente com crianças e adora correr ao ar livre. Apesar do tamanho é muito calmo dentro de casa. Está castrado, vacinado e completamente treinado.",
+    "imageUrl": "https://images.unsplash.com/photo-1633722715463-d30f4f325e24?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800",
+    "status": "Reservado"
+  },
+  "4": {
+    "id": "4",
+    "name": "Mimi",
+    "age": 1,
+    "size": "Pequeno",
+    "species": "Gato",
+    "location": "Coimbra, Portugal",
+    "description": "Mimi é uma gata jovem e brincalhona, sempre pronta para se divertir. Extremamente sociável e adapta-se facilmente a novos ambientes. Está esterilizada e com todas as vacinas em dia.",
+    "imageUrl": "https://images.unsplash.com/photo-1589872267076-a0859175685b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800",
+    "status": "Disponível"
+  },
+  "5": {
+    "id": "5",
+    "name": "Rex",
+    "age": 4,
+    "size": "Médio",
+    "species": "Cão",
+    "location": "Faro, Portugal",
+    "description": "Rex é um beagle adorável e muito amigável, conhecido pelo seu temperamento calmo e lealdade. Adora passeios e é muito obediente. Perfeito para famílias. Está vacinado, castrado e pronto para uma nova família.",
+    "imageUrl": "https://images.unsplash.com/photo-1631048905843-88f82fba8fd4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800",
+    "status": "Disponível"
+  },
+  "6": {
+    "id": "6",
+    "name": "Nina",
+    "age": 3,
+    "size": "Pequeno",
+    "species": "Gato",
+    "location": "Aveiro, Portugal",
+    "description": "Nina é uma gata siamesa elegante e muito comunicativa. Adora conversar com os seus donos e é extremamente leal. Aprecia conforto e rotina. Está esterilizada e com todas as vacinas atualizadas.",
+    "imageUrl": "https://images.unsplash.com/photo-1568152950566-c1bf43f4ab28?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800",
+    "status": "Disponível"
+  },
+  "7": {
+    "id": "7",
+    "name": "Branquinho",
+    "age": 2,
+    "size": "Pequeno",
+    "species": "Coelho",
+    "location": "Setúbal, Portugal",
+    "description": "Branquinho é um coelho branco adorável e muito dócil. Muito sociável e adora receber carinho. Perfeito para famílias com crianças. Está vacinado e castrado. Procura um lar com espaço para saltar e explorar.",
+    "imageUrl": "https://images.unsplash.com/photo-1700655058708-8bf4945e1093?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800",
+    "status": "Disponível"
+  },
+  "8": {
+    "id": "8",
+    "name": "Kiko",
+    "age": 1,
+    "size": "Pequeno",
+    "species": "Ave",
+    "location": "Leiria, Portugal",
+    "description": "Kiko é um papagaio colorido e muito inteligente. Consegue aprender palavras e truques facilmente. É muito ativo e precisa de estimulação mental diária. Está saudável e com todas as vacinas em dia.",
+    "imageUrl": "https://images.unsplash.com/photo-1623922283325-970fc03cf703?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800",
+    "status": "Adotado"
+  }
+}
