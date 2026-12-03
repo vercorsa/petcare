@@ -27,7 +27,7 @@ const statCards = (animals: Animal[], applications: Application[]) => [
   },
   {
     label: "Candidaturas Pendentes",
-    value: applications.filter(a => a.status === "Pendente").length,
+    value: applications.filter(a => ["Pendente", "Em análise"].includes(a.status)).length,
     icon: Clock,
     color: "text-amber-400",
     bg: "bg-amber-500/10",
