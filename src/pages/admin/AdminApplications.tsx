@@ -155,7 +155,7 @@ export default function AdminApplications() {
                             <SelectValue />
                           </SelectTrigger>
                           <SelectContent className="bg-gray-800 border-gray-700">
-                            {["Pendente", "Aprovado", "Rejeitado"].map(s => (
+                            {["Pendente", "Em análise", "Aprovado", "Rejeitado"].map(s => (
                               <SelectItem key={s} value={s} className="text-white text-xs">{s}</SelectItem>
                             ))}
                           </SelectContent>

@@ -404,7 +404,7 @@ export function MapSearch({ selectedDistricts, onConfirm, onClose }: Props) {
     <div className="fixed inset-0 z-200 bg-white flex flex-col">
 
       {/* ── Header ── */}
-      <div className="flex items-center gap-4 px-6 py-3 border-b border-gray-200 bg-white shrink-0 shadow-sm">
+      <div className="relative z-1100 flex items-center gap-4 px-6 py-3 border-b border-gray-200 bg-white shrink-0 shadow-sm">
         <h2 className="text-base font-semibold text-gray-900 whitespace-nowrap hidden sm:block">
           Selecionar zonas
         </h2>
